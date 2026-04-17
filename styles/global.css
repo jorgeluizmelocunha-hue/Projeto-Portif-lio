@@ -15,18 +15,22 @@
     --font-family-inconsolata: 'Inconsolata', monospace;
     --font-family-maven: 'Maven Pro', sans-serif;
     --title-lg: 700 3.5rem/120% var(--font-family-asap);
-    --title-md: 700 1.5rem/120% var(--font-family-asap);
+    --title-md: 650 1.5rem/120% var(--font-family-asap);
     --title-sm: 700 1rem/120% var(--font-family-asap);
     --subtititle: 400 1.25rem/120% var(--font-family-inconsolata);
     --text-md: 400 1rem/140% var(--font-family-maven);
     --text-sm: 400 0.83rem/140% var(--font-family-maven);
 }
 
+
+
+
 body {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     color: var(--color-gray-100);
+    background-color: var(--color-gray-500);
 }
 
 .subtitle {
@@ -35,6 +39,16 @@ body {
 
 h1 {
     font: var(--title-lg);
+}
+
+h2 {
+    font: var(--title-md);
+    color: var(--color-gray-100); 
+}
+
+h3 {
+    font: var(--title-sm);
+    color: var(--color-gray-100);
 }
 
 .text-sm {
