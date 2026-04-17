@@ -1,0 +1,69 @@
+header {
+    height: auto;
+    width: auto;
+    background-image: url(../assets/Background_Intro.png);
+    background-size: contain;
+    justify-items: center;
+}
+
+#info {
+    width: 1040px;
+    justify-items: center;
+    text-align: center;
+    padding-block: 120px 80px;
+}
+
+#user {
+    height: 6.83rem;
+    width: 6.83rem;
+    align-content: center;
+    padding-bottom: 56px;
+}
+
+#avatar {
+    position: relative;
+    height: inherit;
+    width: inherit;
+    margin: 0.25rem;
+    margin-bottom: 0.5rem;
+}
+
+#img-avatar {
+    width: 5.43rem;
+    border: solid 2px var(--color-red);
+    border-radius: 50%;
+    padding: 0.28rem;
+}
+
+#code {
+    width: 2rem;
+    height: 2rem;
+    position: absolute;
+    bottom: 0.5rem;
+    right: 0.25rem;
+}
+
+#description h1 {
+    margin: 0;
+    margin-block: 8px 20px;
+}
+
+#description .subtitle {
+    color: var(--color-gray-200);
+    span {
+        color: var(--color-red);
+    }
+}
+
+#tags {
+    width: 1040px;
+    text-align: center;
+
+    .tag + .tag {
+        margin-left: 1rem ;
+    }
+}
+
+#CaretDouble {
+    padding-block: 94px 57px;
+}
