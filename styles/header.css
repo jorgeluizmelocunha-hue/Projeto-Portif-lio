@@ -1,8 +1,8 @@
 header {
-    height: auto;
     width: auto;
     background-image: url(../assets/Background_Intro.png);
-    background-size: contain;
+    background-size: cover;
+    background-repeat: no-repeat;
     justify-items: center;
 }
 
@@ -14,7 +14,6 @@ header {
 }
 
 #user {
-    height: 6.83rem;
     width: 6.83rem;
     align-content: center;
     padding-bottom: 56px;

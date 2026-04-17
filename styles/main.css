@@ -4,18 +4,18 @@
     margin-block: 72px 144px;
 }
 
-#header {
+#grid-projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.header {
     color: var(--color-red);
 
     h2 {
         margin-block: 0.5rem 3.5rem;
     }
-}
-
-#grid-projects {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
 }
 
 .project {
@@ -36,6 +36,34 @@
         text-align: start;
         padding: 0.25rem;
     }
+
+    h3 {
+        margin: 0;
+        padding-bottom: 0.5rem;
+    }
+}
+
+#services {
+    background-color: var(--color-gray-600);
+    padding-block: 88px 120px;
+    text-align: center;
+    justify-items: center;
+}
+
+#grid-services {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 24px;
+    text-align: start;
+}
+
+.service {
+    border: solid 2px var(--color-gray-500);
+    border-radius: 12px;
+    width: 240px;
+    padding: 20px;
+    display: grid;
+    gap: 20px;
 
     h3 {
         margin: 0;
