@@ -19,9 +19,6 @@
     --text-sm: 400 0.83rem/140% var(--font-family-maven);
 }
 
-
-
-
 body {
     margin: 0;
     padding: 0;
@@ -48,12 +45,15 @@ h3 {
     color: var(--color-gray-100);
 }
 
+.text-md {
+    font: var(--text-md);
+    color: var(--color-gray-200);
+}
+
 .text-sm {
     font: var(--text-sm);
     color: var(--color-gray-300);
 }
-
-
 .tag {
     display: inline-block;
     
